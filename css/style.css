@@ -1,0 +1,129 @@
+:root {
+  --teal-500: hsl(179, 62%, 43%);
+  --green-400: hsl(71, 73%, 54%);
+
+  --teal-100: hsl(204, 43%, 93%);
+  --gray-500: hsl(218, 22%, 67%);
+
+  --ff-karla: 'Karla', sans-serif;
+  --ff-size: 16px;
+
+  --fw-400: 400;
+  --fw-700: 700;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  align-items: center;
+  background-color: var(--teal-100);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--ff-karla);
+  font-size: 16px;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.single-comp {
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 640px;
+}
+
+.join {
+  background-color: hsl(0, 0%, 100%);
+  border-top-right-radius: 9px;
+  border-top-left-radius: 9px;
+  flex-basis: 100%;
+  padding: 32px;
+}
+
+.join__title {
+  color: var(--teal-500);
+  font-weight: var(--fw-700);
+}
+
+.join__highlighted {
+  color: var(--green-400);
+  font-weight: var(--fw-700);
+  margin: 14px 0;
+}
+
+.join__paragraph {
+  color: var(--gray-500);
+  margin-bottom: 8px;
+}
+
+.subscription {
+  flex: 1;
+  color: hsl(0, 0%, 100%);
+  background-color: var(--teal-500);
+  border-bottom-left-radius: 9px;
+  padding: 32px;
+}
+
+.subscription__title {
+  margin-bottom: 15px;
+}
+
+.subscription__p {
+  margin-bottom: 10px;
+}
+
+.subscription__p--weight {
+  color: var(--teal-100);
+  font-weight: 300;
+}
+
+.subscription__span {
+  font-size: 30px;
+  font-weight: var(--fw-700);
+  padding-right: 5px;
+}
+
+.subscription__btn {
+  color: hsl(0, 0%, 100%);
+  cursor: pointer;
+  background-color: var(--green-400);
+  box-shadow: 0 0px 8px 0 rgba(6, 154, 28, 0.2),
+    0 6px 20px 0 rgba(25, 148, 3, 0.19);
+  border-radius: 4px;
+  display: block;
+  font-size: 14px;
+  font-weight: var(--fw-400);
+  margin: 30px 0 0;
+  padding: 20px 30px;
+  text-align: center;
+}
+
+.why-us {
+  flex: 1;
+  color: var(--teal-100);
+  background-color: hsla(178.7, 61.8%, 43.1%, 0.79);
+  border-bottom-right-radius: 9px;
+  padding: 32px;
+}
+
+.why__title {
+  font-weight: var(--fw-700);
+  margin-bottom: 15px;
+}
+
+.why-us__list .why-us__item {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
